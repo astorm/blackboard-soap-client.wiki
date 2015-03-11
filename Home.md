@@ -2,4 +2,4 @@
 
 [Login Using a Registered Tool](https://github.com/astorm/blackboard-soap-client/wiki/Login-Using-a-Registered-Tool)
 
-MakeMethodCall
+[Call a Method After Logging In](https://github.com/astorm/blackboard-soap-client/wiki/Call-a-Method-After-Logging-In)

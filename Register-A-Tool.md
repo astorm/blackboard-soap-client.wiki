@@ -1,5 +1,5 @@
-@todo Issue #9
-@todo Issue #10
+@todo [Issue #9](https://github.com/astorm/blackboard-soap-client/issues/9)
+@todo [Issue #10](https://github.com/astorm/blackboard-soap-client/issues/10)
 
 Registering a Proxy tool is sort of like getting an API key for an oAuth application.  It's something you'll need to do before you can make an API call.
 

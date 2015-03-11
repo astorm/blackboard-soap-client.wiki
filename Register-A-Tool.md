@@ -1,3 +1,6 @@
+@todo Issue #9
+@todo Issue #10
+
 Registering a Proxy tool is sort of like getting an API key for an oAuth application.  It's something you'll need to do before you can make an API call.
 
 To register a tool using the blackboard-soap-client library, use the following code

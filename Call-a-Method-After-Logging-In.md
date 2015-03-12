@@ -27,7 +27,7 @@ Blackboard's SOAP API is actually multiple SOAP APIs. Our library allows you to 
 
     $client_util = $client->getUtil();
 
-In our earlier examples we were using the "Context" API because this is where Blackboard defines the 'registerTool`, `initialize` and `loginTool` methods.  If you wanted to get a list of defined Blackbaord Datasources, you'd use the `getDataSources` method on the "Util" API
+In our earlier examples we were using the "Context" API because this is where Blackboard defines the `registerTool`, `initialize` and `loginTool` methods.  If you wanted to get a list of defined Blackbaord Datasources, you'd use the `getDataSources` method on the "Util" API
 
     $blackboard_url = 'https://examples.blackboard.com';
     $client = new \Pulsestorm\Blackboard\Soap\Client($blackboard_url);

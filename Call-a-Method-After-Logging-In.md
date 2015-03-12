@@ -85,6 +85,8 @@ expects you to pass in a course filter object.  Whenever possible, our library i
 
 Unfortunately, while the WSDL allows us to generate these parameter classes, it does not always provide the context you'll need to use them.  However, this does give you a fighting chance to understand the <s>cryptic</s> [automatically generated and Google-able documentation](http://library.blackboard.com/ref/fd8c40a0-f670-4c48-9e02-c5d84e61eda7/blackboard/ws/course/CourseFilter.html) you'll find online.  
 
+Here's an example of how to use a course filter to fetch a specific course.
+
     $filter = new Pulsestorm\Blackboard\Soap\Parameters\Course\CourseFilter;
     $filter->filterType = '1'; //per CourseFitler.html -- a filter type of `1` filters by course id
 

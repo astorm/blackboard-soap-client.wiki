@@ -1,3 +1,7 @@
+Once you've [registered a proxy tool](https://github.com/astorm/blackboard-soap-client/wiki/Register-A-Tool) and [generated a session id and logged in](https://github.com/astorm/blackboard-soap-client/wiki/Login-Using-a-Registered-Tool), you're ready to call a Blackboard method. 
+
+Blackboard's SOAP API is actually multiple SOAP APIs. Our library allows you to fetch a client for each one. 
+
     //create a top level "master" client
     $client = new \Pulsestorm\Blackboard\Soap\Client($blackboard_url);
     
